@@ -1,0 +1,401 @@
+/* ==========================================
+   GLOBAL
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --yellow:#FFEA6C;
+    --light-yellow:#FFFBA7;
+    --pink:#FF61F8;
+    --white:#ffffff;
+    --text:#222;
+    --shadow:0 8px 24px rgba(0,0,0,0.08);
+    --radius:22px;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    linear-gradient(
+        135deg,
+        #FFFBA7,
+        #fffdf0
+    );
+    color:var(--text);
+    min-height:100vh;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.top-header{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:var(--radius);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:var(--shadow);
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.logo-circle{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:var(--pink);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+.logo-section h1{
+    font-size:1.7rem;
+}
+
+.logo-section p{
+    color:#666;
+}
+
+/* ==========================================
+   STATUS CARDS
+========================================== */
+
+.status-section{
+    display:grid;
+    grid-template-columns:
+    repeat(4,1fr);
+    gap:15px;
+}
+
+.status-card{
+    background:var(--light-yellow);
+    padding:16px;
+    border-radius:18px;
+    min-width:150px;
+    text-align:center;
+}
+
+.status-label{
+    display:block;
+    font-size:0.8rem;
+    color:#555;
+}
+
+.status-value{
+    font-size:1.2rem;
+    font-weight:700;
+    color:var(--pink);
+}
+
+/* ==========================================
+   MAIN
+========================================== */
+
+.main-container{
+    display:grid;
+    grid-template-columns:
+    1.4fr 1fr;
+    gap:20px;
+    padding:0 20px 20px;
+}
+
+/* ==========================================
+   PANELS
+========================================== */
+
+.network-panel,
+.control-panel,
+.table-panel,
+.console-panel,
+.editor-panel{
+    background:white;
+    border-radius:var(--radius);
+    padding:22px;
+    box-shadow:var(--shadow);
+    margin-bottom:20px;
+}
+
+.section-title{
+    margin-bottom:18px;
+    color:var(--pink);
+}
+
+/* ==========================================
+   NETWORK
+========================================== */
+
+.network-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+    min-height:220px;
+}
+
+.node{
+    width:200px;
+    background:var(--light-yellow);
+    padding:20px;
+    border-radius:22px;
+    text-align:center;
+}
+
+.node-icon{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:var(--pink);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.window-display{
+    margin-top:15px;
+}
+
+.frame-window{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:10px;
+}
+
+.frame{
+    width:40px;
+    height:40px;
+    border-radius:12px;
+    background:var(--yellow);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:600;
+}
+
+/* ==========================================
+   COMMUNICATION LINE
+========================================== */
+
+.communication-line{
+    flex:1;
+    margin:0 20px;
+}
+
+.signal-path,
+.ack-path{
+    position:relative;
+    height:10px;
+    background:var(--yellow);
+    border-radius:30px;
+    overflow:hidden;
+    margin:25px 0;
+}
+
+.packet-animation,
+.ack-animation{
+    position:absolute;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    top:-15px;
+}
+
+.packet-animation{
+    background:var(--pink);
+    left:-60px;
+}
+
+.ack-animation{
+    background:#90ee90;
+    right:-60px;
+}
+
+/* ==========================================
+   CONTROLS
+========================================== */
+
+.controls-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(2,1fr);
+    gap:18px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.input-group input{
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:14px;
+    background:var(--light-yellow);
+}
+
+.button-group{
+    display:flex;
+    gap:14px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+button{
+    border:none;
+    padding:14px 22px;
+    border-radius:16px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.primary-btn{
+    background:var(--pink);
+    color:white;
+}
+
+.secondary-btn{
+    background:var(--yellow);
+}
+
+.danger-btn{
+    background:#ffe3e3;
+}
+
+#runCodeBtn{
+    background:var(--pink);
+    color:white;
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.log-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:var(--yellow);
+}
+
+th,td{
+    padding:14px;
+    text-align:center;
+}
+
+tbody tr{
+    border-bottom:1px solid #eee;
+}
+
+/* ==========================================
+   CONSOLE
+========================================== */
+
+.console-output,
+.output-body{
+    max-height:250px;
+    overflow:auto;
+}
+
+.console-line{
+    background:var(--light-yellow);
+    padding:12px;
+    border-radius:12px;
+    margin-bottom:10px;
+}
+
+.success{
+    border-left:5px solid #4caf50;
+}
+
+.error{
+    border-left:5px solid red;
+}
+
+/* ==========================================
+   EDITOR
+========================================== */
+
+.editor-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    gap:20px;
+}
+
+#editor{
+    height:420px;
+    border-radius:18px;
+    overflow:hidden;
+    border:2px solid var(--light-yellow);
+}
+
+.script-output{
+    margin-top:20px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+    .main-container{
+        grid-template-columns:1fr;
+    }
+
+    .status-section{
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    .controls-grid{
+        grid-template-columns:1fr;
+    }
+
+    .status-section{
+        grid-template-columns:1fr;
+    }
+
+    .network-container{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .communication-line{
+        width:100%;
+    }
+}
